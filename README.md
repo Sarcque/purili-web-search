@@ -1,6 +1,6 @@
 # Purili - Free Web Search API (No API Key Required)
  
-**Purili** is a free, privacy-respecting web search API built on a private search index of **39M+ pages** across **1.1M+ domains**, crawled and ranked by Purili's own crawler - not a wrapper around Google or Bing.
+**Purili** is a free, privacy-respecting web search API built on a private search index of **120M+ pages** across **10M+ domains**, crawled and ranked by Purili's own crawler - not a wrapper around Google or Bing.
  
 The same JSON endpoints that power [puri.li](https://puri.li) are open for developers: **organic web search, autocomplete suggestions, infocards / instant answers, news, favicons, and crawl submission.**
  
