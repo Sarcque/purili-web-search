@@ -1,6 +1,6 @@
-# Purili — Free Web Search API (No API Key Required)
+# Purili - Free Web Search API (No API Key Required)
  
-**Purili** is a free, privacy-respecting web search API built on a private search index of **39M+ pages** across **1.1M+ domains**, crawled and ranked by Purili's own crawler — not a wrapper around Google or Bing.
+**Purili** is a free, privacy-respecting web search API built on a private search index of **39M+ pages** across **1.1M+ domains**, crawled and ranked by Purili's own crawler - not a wrapper around Google or Bing.
  
 The same JSON endpoints that power [puri.li](https://puri.li) are open for developers: **organic web search, autocomplete suggestions, infocards / instant answers, news, favicons, and crawl submission.**
  
@@ -12,12 +12,12 @@ The same JSON endpoints that power [puri.li](https://puri.li) are open for devel
  
 ## Why Purili?
  
-- ✅ **Free** — no API key, no billing, no signup
-- 🔒 **Private** — core search runs on Purili's own index, with no per-query tracking intentionally added
-- ⚡ **Fast** — independent index with sub-second latency
-- 🧰 **Complete** — search, suggest, spell correction, infocards, news, favicons
-- 🔎 **Search operators** — `site:`, `intitle:`, `inurl:`, `filetype:`, exact phrases, and exclusions
-- 🌱 **Open to the web** — submit your own site to the crawler
+- ✅ **Free** - no API key, no billing, no signup
+- 🔒 **Private** - core search runs on Purili's own index, with no per-query tracking intentionally added
+- ⚡ **Fast** - independent index with sub-second latency
+- 🧰 **Complete** - search, suggest, spell correction, infocards, news, favicons
+- 🔎 **Search operators** - `site:`, `intitle:`, `inurl:`, `filetype:`, exact phrases, and exclusions
+- 🌱 **Open to the web** - submit your own site to the crawler
 ---
  
 ## Quickstart
@@ -93,7 +93,7 @@ All endpoints are relative to `https://puri.li` and return JSON unless noted.
 | `/api/crawler-stats` | GET | Live crawler and index counters |
 | `/api/submit-site` | GET / POST | Submit a URL as a crawl seed (challenge + rate limited) |
  
-### `GET /api/search` — Web search
+### `GET /api/search` - Web search
  
 Parameters: `q` (query), `page` (1-based), `exact` (boolean).
  
@@ -101,7 +101,7 @@ Parameters: `q` (query), `page` (1-based), `exact` (boolean).
 GET /api/search?q=site:duckduckgo.com%20privacy&page=1
 ```
  
-### `POST /api/search` — Search with a JSON body
+### `POST /api/search` - Search with a JSON body
  
 Same response shape as GET; useful when you don't want query text in the URL.
  
@@ -113,7 +113,7 @@ Same response shape as GET; useful when you don't want query text in the URL.
 }
 ```
  
-### `GET /api/suggest` — Autocomplete
+### `GET /api/suggest` - Autocomplete
  
 ```
 GET /api/suggest?q=google%20m
@@ -125,7 +125,7 @@ GET /api/suggest?q=google%20m
  
 Gambling, adult, URL-like, and noisy all-caps suggestions are filtered.
  
-### `GET /api/correct` — Query correction
+### `GET /api/correct` - Query correction
  
 ```json
 {
@@ -137,7 +137,7 @@ Gambling, adult, URL-like, and noisy all-caps suggestions are filtered.
  
 `type: "showing"` means the corrected query was already searched. `type: "suggestion"` means clients should render a did-you-mean link.
  
-### `GET /api/infocard` — Instant answers & entity cards
+### `GET /api/infocard` - Instant answers & entity cards
  
 ```
 GET /api/infocard?q=capital%20of%20the%20UK
@@ -146,7 +146,7 @@ GET /api/infocard?q=capital%20of%20the%20UK
 Returns Wikipedia-derived facts and instant answers when available; `null` means no confident card exists for the query.
  
 
-### `GET /api/news` — News
+### `GET /api/news` - News
  
 ```
 GET /api/news?q=technology
@@ -154,15 +154,15 @@ GET /api/news?q=technology
  
 Returns cached news feed items. Optimized for the Purili UI rather than a stable public contract.
  
-### `GET /api/favicon` — Favicons
+### `GET /api/favicon` - Favicons
  
 ```
 GET /api/favicon?host=wikipedia.org
 ```
  
-Returns a normalized, long-cached PNG — handy for rendering search results in your own UI.
+Returns a normalized, long-cached PNG - handy for rendering search results in your own UI.
  
-### `GET /api/crawler-stats` — Index statistics
+### `GET /api/crawler-stats` - Index statistics
  
 ```json
 {
@@ -174,7 +174,7 @@ Returns a normalized, long-cached PNG — handy for rendering search results in 
 }
 ```
  
-### `GET/POST /api/submit-site` — Add your site to the index
+### `GET/POST /api/submit-site` - Add your site to the index
  
 Queues public URLs as crawl seeds after a lightweight challenge and rate limit.
  
@@ -233,7 +233,7 @@ Dork-style operators work through the same `/api/search` endpoint as plain text 
  
 ## Authentication, rate limits & stability
  
-- **Authentication:** none. No public API keys yet — all endpoints are open and experimental.
+- **Authentication:** none. No public API keys yet - all endpoints are open and experimental.
 - **Rate limits:** no formal public quotas yet. Please keep automated use light and cache responses.
 - **Stability:** response shapes may change until versioned API routes are introduced. Pin your parsing defensively.
 ## Privacy
@@ -256,4 +256,4 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 - ➕ Submit your site: [puri.li](https://puri.li) → Add site
 ---
  
-*Purili is an independent search engine with its own crawler and index. This API is a developer preview — feedback welcome.*
+*Purili is an independent search engine with its own crawler and index. This API is a developer preview - feedback welcome.*
