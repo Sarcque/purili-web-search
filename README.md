@@ -249,6 +249,10 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 - 📊 **Dashboards** and monitoring (via `/api/crawler-stats`)
 - 🖥️ **Local / self-hosted search frontends**
 - 🤖 Prototyping without paying for a commercial search API
+## Integrations
+
+- [Open WebUI](integrations/open-webui/README.md): use Purili as an external web search provider without an API key or changes to Open WebUI.
+
 ## Links
  
 - 🌐 Search: [puri.li](https://puri.li)
