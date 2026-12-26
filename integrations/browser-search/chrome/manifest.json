@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Purili Search",
+  "version": "1.0.0",
+  "description": "Add Purili as an optional independent web search engine. Your current default stays unchanged.",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "chrome_settings_overrides": {
+    "search_provider": {
+      "name": "Purili",
+      "keyword": "purili",
+      "search_url": "https://puri.li/search?q={searchTerms}",
+      "favicon_url": "https://puri.li/icon-light-32x32.png",
+      "encoding": "UTF-8",
+      "is_default": false
+    }
+  }
+}
