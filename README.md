@@ -261,3 +261,9 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 ---
  
 *Purili is an independent search engine with its own crawler and index. This API is a developer preview - feedback welcome.*
+
+## Additional integrations and examples
+
+- [Browser search providers](integrations/browser-search/README.md) for Firefox and Chrome (optional, no default change).
+- [A small web evidence retrieval pipeline](examples/evidence-retrieval/README.md) with a standard-library Python example and tests.
+- [Dify search tool plugin](https://github.com/Sarcque/purili-dify) (Marketplace review pending).
