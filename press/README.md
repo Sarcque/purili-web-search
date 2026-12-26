@@ -17,9 +17,13 @@ Purili (https://puri.li) is an independently operated search engine that crawls 
 | Search requests | 16,254,514 | December 2026 to 10:50 UTC, 26 Dec (incomplete month) |
 | Search requests | 1,505,766 | 25 Dec 2026 |
 
-December's running total was already 14.7 times November's full-month total at the snapshot. These are aggregate search requests, not unique visitors, active users, or human-only searches. The domain figure is an estimate, not an exact census. The source of traffic growth is not established by these figures.
+December's running total was already 14.7 times November's full-month total at the snapshot. These are aggregate search requests, not unique visitors or active users; automated requests may be included. The domain figure is an estimate, not an exact census. The source of traffic growth is not established by these figures.
 
 Source: [Purili's public statistics](https://puri.li/stats), first-party reported counters. Live numbers change; quote the date and time whenever using this historical snapshot.
+
+[Download the growth chart (SVG)](./search-growth-2026-12-26.svg) · For editorial use, preserve the snapshot date and source.
+
+![Monthly search request chart showing October, November, and incomplete December totals.](./search-growth-2026-12-26.svg)
 
 ## How the web index works
 
