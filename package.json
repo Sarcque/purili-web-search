@@ -1,0 +1,14 @@
+{
+  "name": "purili-web-search",
+  "description": "Purili web search integrations",
+  "author": "Purili",
+  "engines": [
+    {
+      "path": "integrations/degoog/purili",
+      "name": "Purili",
+      "description": "Search the Purili web index directly through its public API. No API key or 4get bridge needed.",
+      "version": "1.0.0",
+      "type": "web"
+    }
+  ]
+}
