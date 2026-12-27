@@ -267,3 +267,5 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 - [Browser search providers](integrations/browser-search/README.md) for Firefox and Chrome (optional, no default change).
 - [A small web evidence retrieval pipeline](examples/evidence-retrieval/README.md) with a standard-library Python example and tests.
 - [Dify search tool plugin](https://github.com/Sarcque/purili-dify) (Marketplace review pending).
+- [Homepage and Homarr](integrations/homelab/README.md): opt-in custom web search configurations for personal dashboards.
+- [Public aggregate search statistics](press/data/2026-12-27/README.md): dated daily and monthly CSV snapshot with methodology.
