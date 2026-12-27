@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-27T07:37:47+00:00",
+  "source": "https://puri.li/api/crawler-stats",
+  "public_stats_page": "https://puri.li/stats",
+  "publisher": "Purili project (first-party)",
+  "first_day": "2026-07-07",
+  "last_day": "2026-12-27",
+  "days": 174,
+  "total_observed_search_requests": 18987497,
+  "latest_day_provisional": true,
+  "index_snapshot": {
+    "pages_indexed": 440222262,
+    "estimated_unique_domains": 12577779,
+    "reported_stats_file_age_seconds": 398414
+  }
+}

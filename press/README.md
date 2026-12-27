@@ -46,3 +46,7 @@ No account is required for searching. Purili's [privacy policy](https://puri.li/
 - [Try the API and examples](https://puri.li/developer)
 
 This fact sheet was prepared by Purili's project team, not an independent evaluator. For editorial questions, technical interviews or clarification, contact [hello@puri.li](mailto:hello@puri.li). Independent testing and critical coverage are welcome.
+
+## Downloadable data
+
+[Daily and monthly search-request CSVs, 27 December 2026](./data/2026-12-27/) — a separate dated snapshot with source, coverage labels and reproduction instructions. The fact sheet above remains the 26 December snapshot.
