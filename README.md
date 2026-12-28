@@ -269,3 +269,5 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 - [Dify search tool plugin](https://github.com/Sarcque/purili-dify) (Marketplace review pending).
 - [Homepage and Homarr](integrations/homelab/README.md): opt-in custom web search configurations for personal dashboards.
 - [Public aggregate search statistics](press/data/2026-12-27/README.md): dated daily and monthly CSV snapshot with methodology.
+- [Raycast and Alfred](integrations/desktop-launchers/README.md): optional launcher shortcuts, including an importable Raycast Quicklink.
+- [Personal website search form](integrations/personal-site-search/README.md): opt-in external public-web search, no JavaScript.
