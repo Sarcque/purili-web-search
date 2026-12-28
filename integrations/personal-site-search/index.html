@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>External web search</title>
+</head>
+<body>
+  <main>
+    <h1>Search the public web</h1>
+    <form action="https://puri.li/search" method="get" role="search" accept-charset="UTF-8" rel="noreferrer">
+      <label for="web-query">Search query</label>
+      <input id="web-query" type="search" name="q" required maxlength="200" autocomplete="off" aria-describedby="web-search-note">
+      <button type="submit">Search on Purili (external)</button>
+      <p id="web-search-note">Submitting sends your query to Purili and opens its website. Do not enter private information. This searches the public web, not just this site.</p>
+    </form>
+  </main>
+</body>
+</html>
