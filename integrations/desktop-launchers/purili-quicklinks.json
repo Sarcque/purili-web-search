@@ -1,0 +1,6 @@
+[
+  {
+    "name": "Search Purili",
+    "link": "https://puri.li/search?q={argument name=\"query\"}"
+  }
+]
