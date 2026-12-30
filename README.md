@@ -264,7 +264,9 @@ Core search and suggestions run on Purili's own index. No per-query tracking is 
 
 ## Additional integrations and examples
 
-- [Browser search providers](integrations/browser-search/README.md) for Firefox and Chrome (optional, no default change).
+- [Browser search providers](integrations/browser-search/README.md): [Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/purili-search/) (v1.0.0 listed); Chrome manual/local setup (optional, no default change).
+- [Offline search-quality evaluation](examples/search-quality-evaluation/README.md): human-labelled precision@k and nDCG@k, with synthetic fixtures and multilingual query examples.
+- [Search relevance without hiding failed queries](articles/search-relevance/README.md): runnable offline tutorial with explicitly synthetic examples.
 - [A small web evidence retrieval pipeline](examples/evidence-retrieval/README.md) with a standard-library Python example and tests.
 - [Dify search tool plugin](https://github.com/Sarcque/purili-dify) (Marketplace review pending).
 - [Homepage and Homarr](integrations/homelab/README.md): opt-in custom web search configurations for personal dashboards.

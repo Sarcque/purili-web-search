@@ -28,6 +28,10 @@ In Homarr's search engine management page, choose to create a custom engine and 
 
 Save the custom engine; open Spotlight and select Purili for a public web search. The [Homarr search engine documentation](https://homarr.dev/docs/management/search-engines/) explains the engine management page and how shortcuts work. Remove the custom engine to revert.
 
+## StartOS / SearXNG
+
+The [Start9 SearXNG 2026.12.1:0 release notes](https://github.com/Start9Labs/searxng-startos/releases/tag/v2026.12.1_0) list Purili among newly included engines, disabled by default. The [upstream SearXNG settings](https://github.com/searxng/searxng/blob/master/searx/settings.yml) also mark Purili web search inactive and disabled (checked 30 December 2026). This is a downstream inclusion, not a separately maintained Purili app or evidence of active use. The [wrapper documentation](https://github.com/Start9Labs/searxng-startos#engine-api-keys-set-engine-keys) describes engine overrides for paid API-key providers; no keyless activation recipe has been verified for Purili in StartOS.
+
 ## Verification and limitations
 
 Checked 27 December 2026 against the linked upstream documentation. The search destination returned HTTP 200 HTML for two URL-encoded examples: [site:mozilla.org firefox](https://puri.li/search?q=site%3Amozilla.org%20firefox) and [C++ & Rust](https://puri.li/search?q=C%2B%2B%20%26%20Rust). URL decoding restored both original strings. This checks the external destination, not the complete dashboard UI; neither full app was run for this recipe.
