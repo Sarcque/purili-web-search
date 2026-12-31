@@ -1,6 +1,6 @@
 # Use Purili with self-hosted home dashboards
 
-Homepage and Homarr already support custom search URLs. Personal, non-commercial home users can opt in to Purili without installing a plugin, using an API key, or modifying upstream code.
+Homepage, Homarr and Dashy already support custom search URLs. Personal, non-commercial home users can opt in to Purili without installing a plugin, using an API key, or modifying upstream code.
 
 ## Homepage
 
@@ -27,6 +27,23 @@ In Homarr's search engine management page, choose to create a custom engine and 
 | Search template | `https://puri.li/search?q=%s` |
 
 Save the custom engine; open Spotlight and select Purili for a public web search. The [Homarr search engine documentation](https://homarr.dev/docs/management/search-engines/) explains the engine management page and how shortcuts work. Remove the custom engine to revert.
+
+## Dashy
+
+Add an unused bang to your current dashboard configuration. This preserves your existing default search engine; only searches explicitly using `/purili` are sent to Purili.
+
+```yaml
+appConfig:
+  webSearch:
+    searchBangs:
+      /purili: 'https://puri.li/search?q='
+```
+
+Merge the entry into your existing `searchBangs` mapping rather than replacing it. Type `/purili C++ & Rust` into Dashy's search bar and press Enter. Dashy removes the bang, URL-encodes the query and uses your existing web-search opening method. Web search must be enabled.
+
+If you prefer Purili for all submitted web searches from your own dashboard, you can instead set `appConfig.webSearch.searchEngine: custom` and `appConfig.webSearch.customSearchEngine: 'https://puri.li/search?q='`. Remove the custom bang or restore the previous search-engine settings to revert.
+
+See [Dashy's web search and custom bangs documentation](https://docs.dashy.to/docs/searching/#using-bangs). On 31 December 2026, nine offline dispatch cases passed against the actual search helpers and submission method in [Dashy 4.10.17 source](https://github.com/Lissy93/dashy/tree/0894141bf8b63f5274f23244ba24cd7c072716cb), with navigation mocked: explicit bang, ordinary default search, other built-in bang, custom engine, Unicode and punctuation, blank input and disabled web search. The full Dashy UI was not run.
 
 ## StartOS / SearXNG
 
