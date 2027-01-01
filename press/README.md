@@ -2,6 +2,8 @@
 
 **Snapshot: 26 December 2026, 10:50 UTC** · [Live statistics](https://puri.li/stats) · Editorial contact: [hello@puri.li](mailto:hello@puri.li)
 
+**Newer data:** [December 2026 month-close snapshot, captured 1 January 2027](./data/2027-01-01/). The fact sheet below is preserved as the original 26 December snapshot.
+
 ## In brief
 
 Purili (https://puri.li) is an independently operated search engine that crawls public websites and builds its own searchable web index. Its core organic results are not supplied by an upstream commercial search API. Search is free for personal use, without requiring an account; advertising and user profiling are not part of the service.

@@ -1,0 +1,7 @@
+month,search_requests,observed_days,calendar_days,coverage
+2026-07,24357,25,31,initial_partial_month
+2026-08,77030,31,31,full_calendar_month
+2026-09,124610,30,30,full_calendar_month
+2026-10,300259,31,31,full_calendar_month
+2026-11,1106307,30,30,full_calendar_month
+2026-12,21143440,31,31,full_calendar_month
